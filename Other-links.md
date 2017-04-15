@@ -4,3 +4,7 @@
 * http://www.cyberforum.ru/java-j2se/thread1292427.html
 * http://stackoverflow.com/questions/2315466/how-to-use-jaxb-to-marshall-unmarshall-a-collection-of-mybean#2315466
 * http://stackoverflow.com/questions/1603404/using-jaxb-to-unmarshal-marshal-a-liststring
+
+
+JavaFX
+* http://devcolibri.com/2381
