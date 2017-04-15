@@ -8,4 +8,4 @@
 <br>
 JavaFX
 
-* http://devcolibri.com/2381
+* https://habrahabr.ru/post/304856/
