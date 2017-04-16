@@ -9,6 +9,7 @@
 Git
 
 * https://git-scm.com/book/ru/v1
+* http://wiki.bitel.ru/index.php/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_%D1%81_git_%D0%B2_Eclipse(EGit)
 
 <br>
 JavaFX
