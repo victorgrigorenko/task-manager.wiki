@@ -6,6 +6,11 @@
 * http://stackoverflow.com/questions/1603404/using-jaxb-to-unmarshal-marshal-a-liststring
 
 <br>
+Git
+
+* https://git-scm.com/book/ru/v1
+
+<br>
 JavaFX
 
 * https://habrahabr.ru/post/304856/
