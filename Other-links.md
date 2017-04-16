@@ -9,3 +9,5 @@
 JavaFX
 
 * https://habrahabr.ru/post/304856/
+* http://www.quizful.net/post/javafx-inception-001
+* http://code.makery.ch/library/javafx-8-tutorial/ru/part1/
