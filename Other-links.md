@@ -1,4 +1,4 @@
-Темы не относящиеся непосредственно к задаче, но косвенно ее затрагивающие
+### Темы не относящиеся непосредственно к задаче, но косвенно ее затрагивающие
 
 * https://dev64.wordpress.com/2012/10/08/constant-interface-java-antipattern/
 * http://www.cyberforum.ru/java-j2se/thread1292427.html
